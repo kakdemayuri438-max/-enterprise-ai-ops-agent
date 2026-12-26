@@ -1,0 +1,10 @@
+langgraph
+langchain-groq
+langchain-community
+tavily-python
+fastapi
+uvicorn
+pydantic
+python-dotenv
+deepeval
+pytest
